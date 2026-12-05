@@ -143,14 +143,12 @@ label.inline select { width: auto; margin: 0; }
   .hero-num { font-size: 52px; }
 }
 
-/* ---------- Back link (calculator pages) ---------- */
 .back-link {
   display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px;
   margin-left: -6px; border-radius: 8px; color: var(--ink-2); text-decoration: none;
 }
 .back-link:hover { background: var(--bg); color: var(--ink); }
 
-/* ---------- Dashboard (index.html) ---------- */
 .home-hero { padding: 36px 0 22px; }
 .home-hero h1 { font-family: Georgia, "Times New Roman", serif; font-size: 38px; font-weight: 400; line-height: 1.15; margin: 0 0 6px; }
 .home-hero p { color: var(--ink-2); margin: 0; font-size: 16px; }
@@ -175,25 +173,22 @@ a.calc-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2p
 .calc-soon .calc-icon { background: transparent; border: 1px dashed var(--line); color: var(--muted); }
 @media (max-width: 480px) { .home-hero h1 { font-size: 30px; } }
 
-/* Brand logo in the header. In dark mode it sits on a light tile so the dark peaks stay visible. */
 .brand-logo { display: block; width: 36px; height: 36px; border-radius: 8px; }
 @media (prefers-color-scheme: dark) {
   .brand-logo { background: #e3edf3; padding: 3px; }
 }
 
-/* Brand header link + calculator sub-bar under it */
 .brand-link { color: inherit; text-decoration: none; }
 .brand-link:hover span { text-decoration: underline; text-underline-offset: 3px; }
 .subbar { border-bottom: 1px solid var(--line); }
 .subbar .top-inner { height: 54px; }
 .subbar .brand { font-size: 16px; }
-/* Narrow screens: let card-head controls wrap; keep the calculator title on one line */
+
 .card-head { flex-wrap: wrap; }
 .chart-pick { min-width: 0; }
 .subbar .brand { min-width: 0; }
 .subbar .brand span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-/* ---------- Money Doubling Calculator ---------- */
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .opt { color: var(--muted); font-weight: 400; }
 .legend { font-size: 13px; color: var(--ink-2); display: inline-flex; align-items: center; gap: 6px; }
@@ -209,7 +204,6 @@ a.calc-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2p
 .explain p { color: var(--ink-2); font-size: 15px; margin: 10px 0 0; }
 .pair label { display: flex; flex-direction: column; justify-content: flex-end; }
 
-/* ---------- Mortgage Calculator ---------- */
 .pay-bar { display: flex; height: 12px; border-radius: 6px; overflow: hidden; margin: 16px 0 10px; background: var(--grid); }
 .pay-bar .seg { min-width: 3px; }
 .pay-legend { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--ink-2); }
@@ -230,7 +224,6 @@ a.calc-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2p
 .legend .dot-extra { background: #5bb07a; margin-left: 10px; }
 @media (min-width: 640px) { .stats.stats-3 { grid-template-columns: repeat(3, 1fr); } }
 
-/* ---------- Car Payment Calculator ---------- */
 .checks { display: flex; flex-wrap: wrap; gap: 10px 24px; margin-top: 14px; }
 label.check { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: var(--ink); cursor: pointer; }
 label.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--accent); }
@@ -246,7 +239,6 @@ label.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ac
 .ibar > span { display: block; height: 100%; background: #d99a2b; border-radius: 4px; }
 @media (max-width: 560px) { .bar-col { display: none; } }
 
-/* ---------- Extended Warranty Calculator ---------- */
 .verdict { margin-top: 14px; padding: 10px 14px; border-radius: 10px; font-size: 15px; border-left: 4px solid; }
 .verdict:empty { display: none; }
 .verdict-skip { background: rgba(91, 176, 122, 0.14); border-color: #5bb07a; }
@@ -268,7 +260,6 @@ label.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ac
 .tips li { font-size: 14px; color: var(--ink-2); padding: 10px 14px; border-radius: 10px; background: var(--bg); border-left: 3px solid var(--accent); }
 .tips:empty { display: none; }
 
-/* ---------- Advanced Retirement Planner ---------- */
 :root { --c-pre: #d99a2b; --c-roth: #5bb07a; --c-brok: var(--accent); --c-ss: #9b7bb8; }
 .acct-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
 .acct { border: 1px solid var(--line); border-top: 4px solid; border-radius: 12px; padding: 14px 16px; background: var(--bg); display: grid; gap: 10px; align-content: start; }
@@ -315,7 +306,6 @@ label.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ac
 .chart-toolbar { display: flex; justify-content: flex-end; margin: 4px 0 10px; }
 .chart-toolbar select { font-weight: 600; }
 
-/* Locked planner cards (dashboard): darker gray panel with a lock in the corner. Still clickable. */
 .calc-card { position: relative; }
 .calc-card.is-locked { background: #e3e1db; border-color: rgba(20, 20, 19, 0.16); }
 .calc-lock {
@@ -327,7 +317,6 @@ label.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ac
   .calc-lock { background: rgba(255, 255, 255, 0.08); }
 }
 
-/* ---------- Dream Goal Planner ---------- */
 .dream-list { display: grid; gap: 8px; margin-bottom: 16px; }
 .dream { border-radius: 10px; background: var(--bg); }
 .dream-row {
@@ -358,7 +347,6 @@ label.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ac
 }
 [hidden] { display: none !important; }
 
-/* ---------- Debt Payoff Planner ---------- */
 .compare { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 20px; }
 .cmp {
   display: flex; flex-direction: column; gap: 4px; text-align: left; padding: 14px 16px; border-radius: var(--radius);
@@ -384,7 +372,6 @@ label.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ac
 .row-actions button + button { margin-left: 6px; }
 @media (max-width: 640px) { .debt-table th:nth-child(5), .debt-table td:nth-child(5) { display: none; } }
 
-/* ---------- Spending Plan ---------- */
 :root { --sp-needs: var(--accent); --sp-wants: #9b7bb8; --sp-saving: #5bb07a; --sp-giving: #3d9a9c; --sp-dreams: #d99a2b; }
 .sp-bars { --sp-label: 120px; position: relative; display: grid; gap: 10px; margin: 6px 0 18px; }
 .sp-bar-row { display: grid; grid-template-columns: var(--sp-label) minmax(0, 1fr); align-items: center; }
@@ -438,7 +425,6 @@ label.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ac
 @media (max-width: 560px) { .sp-compare th:nth-child(4), .sp-compare td:nth-child(4) { display: none; } }
 @media (max-width: 560px) { .sp-compare th, .sp-compare td { padding: 8px 6px; } }
 
-/* ---------- Emergency Fund Planner ---------- */
 .ef-progress { height: 10px; border-radius: 6px; background: var(--grid); overflow: hidden; margin: 16px 0 6px; max-width: 520px; }
 .ef-progress span { display: block; height: 100%; background: #5bb07a; border-radius: 6px; transition: width .2s; }
 .chart .ef-goal { stroke: #5bb07a; stroke-width: 1.5; stroke-dasharray: 6 4; }
@@ -453,7 +439,6 @@ label.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ac
 .ef-suggest { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
 #use-spending { justify-self: start; }
 
-/* ---------- Couples Fair-Share Planner ---------- */
 :root { --fs-1: var(--accent); --fs-2: #9b7bb8; }
 .fs-hero { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 6px; }
 .fs-amt { display: grid; border-left: 4px solid var(--fs-1); padding-left: 14px; }
@@ -481,7 +466,6 @@ label.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ac
   .fs-hero { gap: 10px; }
 }
 
-/* ---------- Cost of a Habit Planner ---------- */
 .hb-head, .hb-line { display: grid; grid-template-columns: minmax(0, 1fr) 104px 70px 112px 92px auto; gap: 6px; align-items: center; }
 .hb-head { font-size: 13px; font-weight: 600; color: var(--ink-2); margin-bottom: 6px; }
 .hb-head .num { text-align: right; }
@@ -504,7 +488,6 @@ label.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ac
   .hb-line .sp-del { grid-area: del; justify-self: end; }
 }
 
-/* ---------- Owner's Pay & Tax Set-Aside ---------- */
 :root { --op-profit: #5bb07a; --op-pay: var(--accent); --op-tax: #d99a2b; --op-opex: #8f8d86; }
 .op-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 20px; }
 .op-card { border-top: 4px solid var(--op-pay); }
@@ -524,7 +507,6 @@ label.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ac
 @media (max-width: 560px) { .op-bar .sp-seg { font-size: 0; } }
 @media (max-width: 560px) { .op-cards, .op-pcts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .op-card .v { font-size: 19px; } }
 
-/* ---------- Net Worth Snapshot ---------- */
 :root { --nw-cash: #5bb07a; --nw-invest: var(--accent); --nw-property: #9b7bb8; --nw-debts: #d9673b; }
 .nw-cash { border-top-color: var(--nw-cash); }
 .nw-invest { border-top-color: var(--nw-invest); }
@@ -550,7 +532,6 @@ label.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ac
   .nw-history th, .nw-history td { padding: 8px 6px; }
 }
 
-/* ---------- Rent vs. Buy Planner ---------- */
 .chart .rb-rent { fill: none; stroke: #9b7bb8; stroke-width: 2.25; }
 .chart .rb-stay { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 4 4; }
 .rb-sw-buy { background: var(--accent); }
@@ -563,7 +544,6 @@ label.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ac
 .rb-years td, .rb-years th { white-space: nowrap; }
 @media (max-width: 560px) { .rb-years th, .rb-years td { padding: 8px 5px; font-size: 14px; } }
 
-/* ---------- Credit Card Minimum Trap ---------- */
 .chart .ct-min { fill: none; stroke: var(--danger); stroke-width: 2; }
 .chart .ct-area { fill: rgba(217, 103, 59, 0.12); }
 .ct-sw-min { background: var(--danger); }
@@ -573,7 +553,6 @@ label.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ac
 .stat .v small { font-size: 13px; font-weight: 400; color: var(--ink-2); }
 #from-debt-wrap[hidden] { display: none !important; }
 
-/* ---------- VTSAX and Chill Planner ---------- */
 .vc-intro { margin: 0 0 12px; }
 .vc-insts { display: grid; gap: 10px; }
 .vc-inst { display: grid; grid-template-columns: minmax(0, 1fr) 120px 120px; gap: 12px; align-items: center; padding: 12px 14px; border: 1px solid var(--line); border-left: 4px solid var(--vc); border-radius: 10px; }

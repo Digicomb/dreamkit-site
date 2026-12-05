@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Extended Warranty Planner</title>
+  <link rel="icon" type="image/svg+xml" href="../brands/ddm/logo.svg">
+  <link rel="stylesheet" href="../styles.css?v=44">
+</head>
+<body data-root="../">
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand brand-link" id="brand-home" href="../">
+        <img id="brand-logo" class="brand-logo" src="../brands/ddm/logo.svg" width="36" height="36" alt="">
+        <span id="brand-name">Dream Driven Money Tools</span>
+      </a>
+    </div>
+  </header>
+  <header class="subbar">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <a class="back-link" href="../" aria-label="All planners" title="All planners">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M16 3L5 7V15C5 22 10 27 16 29C22 27 27 22 27 15V7ZM9.5 17.5L11 16L14.5 19.5L21 13L22.5 14.5L14.5 22.5Z" fill="#2a78d6" fill-rule="evenodd"/></svg>
+        <span>Extended Warranty Planner</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-main">
+        <div class="label" id="hero-label">On average</div>
+        <div class="hero-num" id="hero-num">$0</div>
+        <div class="sub" id="hero-sub"></div>
+        <div class="verdict" id="verdict"></div>
+      </div>
+      <div class="settings card">
+        <label>What's it for? <span class="opt">(optional)</span>
+          <input id="name" type="text" maxlength="60" placeholder="Used SUV, refrigerator, laptop…">
+        </label>
+        <div class="pair">
+          <label>Warranty price ($)
+            <input id="price" type="number" min="1" step="25" inputmode="decimal">
+          </label>
+          <label>Coverage (years)
+            <input id="years" type="number" min="0.5" max="15" step="0.5" inputmode="decimal">
+          </label>
+        </div>
+        <div class="pair">
+          <label>Deductible per repair ($)
+            <input id="deductible" type="number" min="0" step="25" inputmode="decimal">
+          </label>
+          <label>Cost to replace the item ($)
+            <input id="replace" type="number" min="1" step="50" inputmode="decimal">
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>How likely is a repair?</h2></div>
+      <div class="grid">
+        <label>Typical repair cost ($)
+          <input id="repair" type="number" min="1" step="50" inputmode="decimal">
+        </label>
+        <label>Chance it needs a covered repair during coverage (%)
+          <input id="chance" type="number" min="0" max="100" step="1" inputmode="decimal">
+        </label>
+        <label>Repairs if it does break
+          <input id="count" type="number" min="1" max="10" step="1" inputmode="numeric">
+        </label>
+      </div>
+      <input id="chance-slider" class="slider" type="range" min="0" max="100" step="1" aria-label="Chance of a covered repair">
+      <p class="hint">Not sure? Look up reliability ratings and common repair costs for your make and model.
+        A repair can't cost more than replacing the item, so repair costs are capped at the replacement cost.</p>
+      <p class="error" id="form-error" role="alert"></p>
+    </section>
+
+    <section class="stats stats-3" id="stats"></section>
+
+    <section class="card chart-card">
+      <div class="card-head">
+        <h2>Which costs less at different chances of a repair</h2>
+        <span class="legend"><span class="dot dot-buy"></span> Buy the warranty <span class="dot dot-skip"></span> Skip it</span>
+      </div>
+      <div id="chart" class="chart"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>Things the numbers don't show</h2></div>
+      <div class="checks checks-col">
+        <label class="check"><input type="checkbox" data-tip="savings"> I could pay for a repair from savings without real hardship</label>
+        <label class="check"><input type="checkbox" data-tip="covered"> It's already covered for part of this time (manufacturer warranty or my credit card)</label>
+        <label class="check"><input type="checkbox" data-tip="unreliable"> This model has a poor reliability record</label>
+        <label class="check"><input type="checkbox" data-tip="critical"> A breakdown would cause a serious problem, like not getting to work</label>
+        <label class="check"><input type="checkbox" data-tip="fine"> I haven't read what the warranty excludes and how claims are paid</label>
+      </div>
+      <ul class="tips" id="tips" role="list"></ul>
+    </section>
+
+    <section class="card explain">
+      <h2>How this works</h2>
+      <p>
+        Warranties are priced so the seller makes money on average, so for most people, most
+        of the time, skipping them and saving the money comes out ahead. This planner
+        compares the warranty's cost (price plus expected deductibles) with the repair bills
+        you'd expect to pay without it, based on your estimate of how likely a repair is.
+      </p>
+      <p>
+        It's an educational estimate, not a recommendation for any specific product. Results
+        depend heavily on the chance of a repair you enter.
+      </p>
+    </section>
+
+    <p class="foot">Your numbers are saved in this browser only.</p>
+  </main>
+
+  <script src="../toolkit.js?v=41"></script>
+  <script src="../brand.js?v=17"></script>
+  <script src="app.js?v=20"></script>
+</body>
+</html>

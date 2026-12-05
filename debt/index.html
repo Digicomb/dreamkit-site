@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Debt Payoff Planner</title>
+  <link rel="icon" type="image/svg+xml" href="../brands/ddm/logo.svg">
+  <link rel="stylesheet" href="../styles.css?v=44">
+</head>
+<body data-root="../">
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand brand-link" id="brand-home" href="../">
+        <img id="brand-logo" class="brand-logo" src="../brands/ddm/logo.svg" width="36" height="36" alt="">
+        <span id="brand-name">Dream Driven Money Tools</span>
+      </a>
+    </div>
+  </header>
+  <header class="subbar">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <a class="back-link" href="../" aria-label="All planners" title="All planners">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M4 6H10V26H4ZM13 11H19V26H13ZM22 17H28V26H22Z" fill="#2a78d6"/></svg>
+        <span>Debt Payoff Planner</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-main">
+        <div class="label" id="hero-label">You could be debt-free by</div>
+        <div class="hero-num" id="hero-num">—</div>
+        <div class="sub" id="hero-sub">Add a debt to get started.</div>
+        <div class="verdict verdict-skip" id="verdict"></div>
+      </div>
+      <div class="settings card">
+        <label>Extra toward debt each month ($)
+          <input id="extra" type="number" min="0" step="25" inputmode="decimal">
+        </label>
+        <label>Payoff method
+          <select id="strategy">
+            <option value="avalanche">Avalanche: highest interest rate first</option>
+            <option value="snowball">Snowball: smallest balance first</option>
+          </select>
+        </label>
+        <p class="hint" id="budget-note"></p>
+      </div>
+    </section>
+
+    <section class="compare" id="compare"></section>
+
+    <section class="card chart-card">
+      <div class="card-head">
+        <h2>Total debt over time</h2>
+        <span class="legend" id="chart-legend"></span>
+      </div>
+      <div id="chart" class="chart"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2 id="order-title">Your debts, in payoff order</h2></div>
+      <div class="table-wrap">
+        <table class="dbl-table debt-table">
+          <thead><tr><th>#</th><th>Debt</th><th class="num">Balance</th><th class="num">Rate</th><th class="num">Minimum</th><th class="num">Paid off</th><th></th></tr></thead>
+          <tbody id="debts"></tbody>
+        </table>
+      </div>
+      <p class="hint warn" id="min-warn"></p>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2 id="form-title">Add a debt</h2></div>
+      <form id="debt-form" novalidate>
+        <input type="hidden" id="f-id">
+        <div class="grid">
+          <label>Debt name<input id="f-name" maxlength="50" placeholder="Visa card" required></label>
+          <label>Balance owed ($)<input id="f-balance" type="number" min="1" step="0.01" placeholder="4800" required></label>
+          <label>Interest rate (APR %)<input id="f-apr" type="number" min="0" max="60" step="0.01" placeholder="22.9" required></label>
+          <label>Minimum payment ($/month)<input id="f-min" type="number" min="1" step="0.01" placeholder="120" required></label>
+        </div>
+        <p class="error" id="form-error" role="alert"></p>
+        <div class="form-actions">
+          <button type="submit" class="primary" id="f-submit">Add debt</button>
+          <button type="button" class="ghost" id="f-cancel" hidden>Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card explain">
+      <h2>Snowball or avalanche?</h2>
+      <p>
+        Both methods pay the minimum on every debt and put every extra dollar on one target debt.
+        When a debt is paid off, its payment rolls onto the next one, so your payments grow like a
+        snowball.
+      </p>
+      <p>
+        <strong>Avalanche</strong> targets the highest interest rate first and saves the most money.
+        <strong>Snowball</strong> targets the smallest balance first, giving quicker wins that help
+        many people stay motivated. The best method is the one you'll stick with.
+      </p>
+      <p>
+        Estimates assume rates and minimums stay the same and no new charges are added. This is an
+        educational tool, not financial advice.
+      </p>
+    </section>
+
+    <p class="foot">Your debts are saved in this browser only.</p>
+  </main>
+
+  <script src="../toolkit.js?v=41"></script>
+  <script src="../brand.js?v=28"></script>
+  <script src="app.js?v=29"></script>
+</body>
+</html>

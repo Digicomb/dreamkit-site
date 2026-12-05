@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Owner's Pay &amp; Tax Set-Aside</title>
+  <link rel="icon" type="image/svg+xml" href="../brands/ddm/logo.svg">
+  <link rel="stylesheet" href="../styles.css?v=44">
+</head>
+<body data-root="../">
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand brand-link" id="brand-home" href="../">
+        <img id="brand-logo" class="brand-logo" src="../brands/ddm/logo.svg" width="36" height="36" alt="">
+        <span id="brand-name">Dream Driven Money Tools</span>
+      </a>
+    </div>
+  </header>
+  <header class="subbar">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <a class="back-link" href="../" aria-label="All planners" title="All planners">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill-rule="evenodd" d="M11 5H21V10H28V26H4V10H11ZM14 8V10H18V8ZM4 16V18H28V16Z" fill="#2a78d6"/></svg>
+        <span>Owner's Pay &amp; Tax Set-Aside</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-main">
+        <div class="label">Pay yourself each month</div>
+        <div class="hero-num" id="hero-num">$0</div>
+        <div class="sub" id="hero-sub"></div>
+        <div class="verdict" id="verdict"></div>
+      </div>
+      <div class="settings card">
+        <label>Money coming in each month ($)
+          <input id="revenue" type="number" min="0" step="100" inputmode="decimal">
+        </label>
+        <label>Materials and subcontractors ($/month)
+          <input id="materials" type="number" min="0" step="100" inputmode="decimal">
+        </label>
+        <label>Move money to your accounts
+          <select id="freq">
+            <option value="twice">Twice a month (10th &amp; 25th)</option>
+            <option value="weekly">Weekly</option>
+            <option value="monthly">Monthly</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section class="op-cards" id="cards"></section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>Your split of real revenue</h2>
+        <span class="sp-group-total" id="real-total"></span>
+      </div>
+      <div class="sp-bar op-bar" id="bar"></div>
+      <div class="grid op-pcts">
+        <label>Profit (%)<input id="p-profit" type="number" min="0" max="100" step="1" inputmode="decimal"></label>
+        <label>Owner's pay (%)<input id="p-pay" type="number" min="0" max="100" step="1" inputmode="decimal"></label>
+        <label>Taxes (%)<input id="p-tax" type="number" min="0" max="100" step="1" inputmode="decimal"></label>
+        <label>Operating costs (%)<input id="p-opex" type="number" disabled></label>
+      </div>
+      <p class="error" id="pct-error" role="alert"></p>
+      <div class="op-target">
+        <p class="hint" id="target-note"></p>
+        <button type="button" class="small" id="use-target">Use these targets</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>Check your operating costs</h2></div>
+      <div class="grid">
+        <label>What you spend now to run the business ($/month)<input id="actual" type="number" min="0" step="100" inputmode="decimal"></label>
+      </div>
+      <div class="verdict" id="opex-verdict"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>Quarterly estimated taxes</h2></div>
+      <div class="table-wrap">
+        <table class="dbl-table">
+          <thead><tr><th>Due</th><th>For income earned</th><th class="num">From your tax account</th></tr></thead>
+          <tbody id="taxes"></tbody>
+        </table>
+      </div>
+      <p class="hint">
+        Due dates move to the next business day when they fall on a weekend; holidays can shift them too, so check IRS.gov.
+        Self-employment tax alone is about 15.3% of most net earnings, before income tax, so the right tax percentage depends on your profit and your tax bracket.
+        A tax professional can tell you what's right for you.
+      </p>
+    </section>
+
+    <section class="card explain">
+      <h2>Pay yourself first, on purpose</h2>
+      <p>
+        Most owners pay the bills first and take whatever is left. This planner flips that: each time you move money,
+        set aside profit, your pay and taxes first, and run the business on the rest. Many owners use a separate bank
+        account for each one so the money is easy to see and hard to borrow.
+      </p>
+      <p>
+        "Real revenue" is what comes in minus materials and subcontractors you pass through to customers.
+        The targets are common starting points by business size, inspired by the Profit First method. If you're far
+        from them, move a percent or two each quarter rather than all at once. Once a quarter, many owners take half
+        of the profit account as a bonus and leave the rest as a cushion.
+      </p>
+      <p>This is an educational tool, not tax or financial advice.</p>
+    </section>
+
+    <p class="foot">Your numbers are saved in this browser only.</p>
+  </main>
+
+  <script src="../toolkit.js?v=41"></script>
+  <script src="../brand.js?v=29"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>

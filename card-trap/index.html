@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Credit Card Minimum Trap</title>
+  <link rel="icon" type="image/svg+xml" href="../brands/ddm/logo.svg">
+  <link rel="stylesheet" href="../styles.css?v=44">
+</head>
+<body data-root="../">
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand brand-link" id="brand-home" href="../">
+        <img id="brand-logo" class="brand-logo" src="../brands/ddm/logo.svg" width="36" height="36" alt="">
+        <span id="brand-name">Dream Driven Money Tools</span>
+      </a>
+    </div>
+  </header>
+  <header class="subbar">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <a class="back-link" href="../" aria-label="All planners" title="All planners">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill-rule="evenodd" d="M3 7H29V25H3ZM3 11V14H29V11ZM6 19V21H13V19Z" fill="#2a78d6"/></svg>
+        <span>Credit Card Minimum Trap</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-main">
+        <div class="label">Paying only the minimum takes</div>
+        <div class="hero-num" id="hero-num">—</div>
+        <div class="sub" id="hero-sub"></div>
+        <div class="verdict" id="verdict"></div>
+      </div>
+      <div class="settings card">
+        <label>Card balance ($)
+          <input id="balance" type="number" min="0" step="100" inputmode="decimal">
+        </label>
+        <label>Interest rate (APR %)
+          <input id="apr" type="number" min="0" max="40" step="0.1" inputmode="decimal">
+        </label>
+        <label>Instead, pay each month ($)
+          <input id="fixed" type="number" min="0" step="10" inputmode="decimal">
+        </label>
+        <label id="from-debt-wrap" hidden>Use a card from my Debt Payoff Planner
+          <select id="from-debt"></select>
+        </label>
+      </div>
+    </section>
+
+    <section class="stats stats-3" id="stats"></section>
+
+    <section class="card chart-card">
+      <div class="card-head">
+        <h2>Your balance over time</h2>
+        <span class="legend"><span class="lg"><span class="sw ct-sw-min"></span>Minimum only</span><span class="lg"><span class="sw ct-sw-fixed"></span>Your payment</span></span>
+      </div>
+      <div id="chart" class="chart"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>Compare payments</h2></div>
+      <div class="table-wrap">
+        <table class="dbl-table ct-table">
+          <thead><tr><th>Each month</th><th class="num">Debt-free in</th><th class="num">Interest</th></tr></thead>
+          <tbody id="table"></tbody>
+        </table>
+      </div>
+      <p class="hint">Tap a row to use that payment.</p>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>How your card figures the minimum</h2></div>
+      <div class="grid">
+        <label>Minimum payment rule
+          <select id="rule">
+            <option value="1i">1% of balance plus interest</option>
+            <option value="2">2% of balance</option>
+            <option value="3">3% of balance</option>
+          </select>
+        </label>
+        <label>Lowest minimum ($)<input id="floor" type="number" min="0" step="5" inputmode="decimal"></label>
+      </div>
+      <p class="hint">Look for “minimum payment” in your card’s terms. Many cards use 1% of the balance plus that month’s interest, or $25 to $40, whichever is more. This assumes no new charges.</p>
+    </section>
+
+    <section class="card explain">
+      <h2>Why the minimum is a trap</h2>
+      <p>
+        The minimum shrinks as your balance shrinks, so each month you pay a little less and the payoff stretches out for years.
+        Most of each early payment goes to interest. Your statement has a box showing how long minimum payments would take,
+        and what you’d pay each month to be done in 3 years.
+      </p>
+      <p>
+        The simplest fix: keep paying at least your first minimum every month, even as the minimum drops, and stop adding new charges.
+        To pay off several debts, use the Debt Payoff Planner.
+      </p>
+      <p>This is an educational tool, not financial advice.</p>
+    </section>
+
+    <p class="foot">Your numbers are saved in this browser only.</p>
+  </main>
+
+  <script src="../toolkit.js?v=41"></script>
+  <script src="../brand.js?v=29"></script>
+  <script src="app.js?v=2"></script>
+</body>
+</html>

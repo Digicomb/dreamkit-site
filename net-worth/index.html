@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Net Worth Snapshot</title>
+  <link rel="icon" type="image/svg+xml" href="../brands/ddm/logo.svg">
+  <link rel="stylesheet" href="../styles.css?v=44">
+</head>
+<body data-root="../">
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand brand-link" id="brand-home" href="../">
+        <img id="brand-logo" class="brand-logo" src="../brands/ddm/logo.svg" width="36" height="36" alt="">
+        <span id="brand-name">Dream Driven Money Tools</span>
+      </a>
+    </div>
+  </header>
+  <header class="subbar">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <a class="back-link" href="../" aria-label="All planners" title="All planners">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M4 26H28V29H4ZM6 15H10V24H6ZM14 9H18V24H14ZM22 3H26V24H22Z" fill="#2a78d6"/></svg>
+        <span>Net Worth Snapshot</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-main">
+        <div class="label">Your net worth today</div>
+        <div class="hero-num" id="hero-num">$0</div>
+        <div class="sub" id="hero-sub"></div>
+        <div class="verdict" id="verdict"></div>
+      </div>
+      <div class="settings card nw-snap">
+        <p class="hint nw-snap-text" id="snap-text"></p>
+        <button type="button" id="save-snap">Save today’s snapshot</button>
+        <p class="hint">Save one each month or quarter to watch your progress.</p>
+      </div>
+    </section>
+
+    <section class="stats stats-3" id="stats"></section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>What you own vs. what you owe</h2>
+        <span class="legend" id="nw-legend"></span>
+      </div>
+      <div class="sp-bars" id="nw-bars"></div>
+    </section>
+
+    <section class="sp-groups" id="nw-groups"></section>
+
+    <section class="card chart-card">
+      <div class="card-head"><h2>Your net worth over time</h2></div>
+      <div id="chart" class="chart"></div>
+      <p class="hint" id="chart-empty"></p>
+      <div class="table-wrap" id="history-wrap">
+        <table class="dbl-table nw-history">
+          <thead><tr><th>Date</th><th class="num">Own</th><th class="num">Owe</th><th class="num">Net worth</th><th class="num">Change</th><th></th></tr></thead>
+          <tbody id="history"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card explain">
+      <h2>What net worth tells you</h2>
+      <p>
+        Net worth is everything you own minus everything you owe. It isn't a grade, it's a starting line.
+        A negative number is common early on, especially with student loans, and every dollar saved or debt paid moves it up.
+      </p>
+      <p>
+        Use what things would sell for today, not what you paid: check a home value estimate and a used-car pricing guide,
+        and use account balances from your latest statements. Watch the trend over months and years more than any single number.
+      </p>
+      <p>This is an educational tool, not financial advice.</p>
+    </section>
+
+    <p class="foot">Your numbers and snapshots are saved in this browser only.</p>
+  </main>
+
+  <script src="../toolkit.js?v=41"></script>
+  <script src="../brand.js?v=29"></script>
+  <script src="app.js?v=2"></script>
+</body>
+</html>

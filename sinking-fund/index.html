@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sinking Fund Planner</title>
+  <link rel="icon" type="image/svg+xml" href="../brands/ddm/logo.svg">
+  <link rel="stylesheet" href="../styles.css?v=44">
+</head>
+<body data-root="../">
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand brand-link" id="brand-home" href="../">
+        <img id="brand-logo" class="brand-logo" src="../brands/ddm/logo.svg" width="36" height="36" alt="">
+        <span id="brand-name">Dream Driven Money Tools</span>
+      </a>
+    </div>
+  </header>
+  <header class="subbar">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <a class="back-link" href="../" aria-label="All planners" title="All planners">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M4 28V22H10V16H16V10H22V4H28V28Z" fill="#2a78d6"/></svg>
+        <span>Sinking Fund Planner</span>
+      </div>
+      <div class="top-actions">
+        <button type="button" id="export-btn" class="ghost">Export</button>
+        <label class="ghost file-btn">Import<input type="file" id="import-file" accept="application/json" hidden></label>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-main">
+        <div class="label">Save every paycheck</div>
+        <div class="hero-num" id="total-per-check">$0.00</div>
+        <div class="sub" id="total-sub">Add an item to get started.</div>
+      </div>
+      <div class="settings card">
+        <label>Pay frequency
+          <select id="pay-freq">
+            <option value="weekly">Weekly</option>
+            <option value="biweekly">Every 2 weeks</option>
+            <option value="semimonthly">Twice a month (1st &amp; 15th)</option>
+            <option value="monthly">Monthly</option>
+          </select>
+        </label>
+        <label>Next payday
+          <input type="date" id="next-payday">
+        </label>
+      </div>
+    </section>
+
+    <section class="stats" id="stats"></section>
+
+    <section class="card chart-card">
+      <div class="card-head">
+        <label class="inline chart-pick"><span class="sr-only">Chart for</span>
+          <select id="chart-item" aria-label="Item to chart"></select>
+        </label>
+        <label class="inline">Show
+          <select id="horizon">
+            <option value="3" selected>3 months</option>
+            <option value="6">6 months</option>
+            <option value="12">1 year</option>
+            <option value="24">2 years</option>
+            <option value="36">3 years</option>
+            <option value="48">4 years</option>
+            <option value="60">5 years</option>
+            <option value="120">10 years</option>
+          </select>
+        </label>
+      </div>
+      <div id="chart-detail"></div>
+      <div id="total-chart" class="chart"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2 id="form-title">Add an item</h2>
+      </div>
+      <form id="item-form" novalidate>
+        <input type="hidden" id="f-id">
+        <div class="grid">
+          <label>Item<input id="f-name" placeholder="Car battery" required></label>
+          <label>Cost today ($)<input id="f-cost" type="number" min="0.01" step="0.01" placeholder="120" required></label>
+          <label>Lasts (months)<input id="f-life" type="number" min="1" step="1" placeholder="48" required></label>
+          <label>Last bought on<input id="f-bought" type="date" required></label>
+          <label>Already saved ($)<input id="f-saved" type="number" min="0" step="0.01" placeholder="0"></label>
+          <label>Price increase / yr (%)<input id="f-infl" type="number" min="0" max="50" step="0.1" placeholder="0"></label>
+        </div>
+        <p class="error" id="form-error" role="alert"></p>
+        <div class="form-actions">
+          <button type="submit" class="primary" id="f-submit">Add item</button>
+          <button type="button" class="ghost" id="f-cancel" hidden>Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <p class="foot">Your items are saved in this browser only. Use Export to back them up.</p>
+  </main>
+
+  <script src="../toolkit.js?v=41"></script>
+  <script src="../brand.js?v=12"></script>
+  <script src="app.js?v=20"></script>
+</body>
+</html>

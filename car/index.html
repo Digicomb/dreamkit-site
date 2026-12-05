@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Car Payment Planner</title>
+  <link rel="icon" type="image/svg+xml" href="../brands/ddm/logo.svg">
+  <link rel="stylesheet" href="../styles.css?v=44">
+</head>
+<body data-root="../">
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand brand-link" id="brand-home" href="../">
+        <img id="brand-logo" class="brand-logo" src="../brands/ddm/logo.svg" width="36" height="36" alt="">
+        <span id="brand-name">Dream Driven Money Tools</span>
+      </a>
+    </div>
+  </header>
+  <header class="subbar">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <a class="back-link" href="../" aria-label="All planners" title="All planners">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M5 15L8.5 8H23.5L27 15H28.5V24H25.5V27H21.5V24H10.5V27H6.5V24H3.5V15ZM9.5 14H22.5L20.8 10H11.2Z" fill="#2a78d6" fill-rule="evenodd"/></svg>
+        <span>Car Payment Planner</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-main">
+        <div class="label">Estimated monthly payment</div>
+        <div class="hero-num" id="hero-num">$0</div>
+        <div class="sub" id="hero-sub"></div>
+      </div>
+      <div class="settings card">
+        <label>Car price ($)
+          <input id="price" type="number" min="500" step="500" inputmode="decimal">
+        </label>
+        <label>Down payment ($)
+          <input id="down" type="number" min="0" step="500" inputmode="decimal">
+        </label>
+        <div class="pair">
+          <label>Interest rate (APR %)
+            <input id="rate" type="number" min="0" max="35" step="0.1" inputmode="decimal">
+          </label>
+          <label>Loan length
+            <select id="term">
+              <option value="36">36 months</option>
+              <option value="48">48 months</option>
+              <option value="60">60 months</option>
+              <option value="72">72 months</option>
+              <option value="84">84 months</option>
+            </select>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>Trade-in, taxes and fees</h2></div>
+      <div class="grid">
+        <label>Trade-in value ($)
+          <input id="trade" type="number" min="0" step="500" inputmode="decimal">
+        </label>
+        <label>Still owed on trade-in ($)
+          <input id="owed" type="number" min="0" step="500" inputmode="decimal">
+        </label>
+        <label>Sales tax (%)
+          <input id="tax" type="number" min="0" max="20" step="0.05" inputmode="decimal">
+        </label>
+        <label>Title, registration and dealer fees ($)
+          <input id="fees" type="number" min="0" step="50" inputmode="decimal">
+        </label>
+      </div>
+      <div class="checks">
+        <label class="check"><input id="finance-extras" type="checkbox"> Add tax and fees to the loan</label>
+        <label class="check"><input id="trade-credit" type="checkbox"> Trade-in lowers the taxed amount <span class="opt">(true in most states)</span></label>
+      </div>
+      <p class="hint warn" id="trade-note"></p>
+      <p class="error" id="form-error" role="alert"></p>
+    </section>
+
+    <section class="stats" id="stats"></section>
+
+    <section class="card chart-card">
+      <div class="card-head">
+        <h2>Compare loan lengths</h2>
+        <span class="legend">Bar = total interest · tap a row to choose it</span>
+      </div>
+      <div class="table-wrap">
+        <table class="dbl-table term-table">
+          <thead><tr><th>Length</th><th class="num">Monthly</th><th class="num">Total interest</th><th class="bar-col"></th></tr></thead>
+          <tbody id="compare"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card explain">
+      <h2>About these numbers</h2>
+      <p>
+        Payments use a standard fixed-rate auto loan. Longer loans lower the monthly payment
+        but add interest, and a car usually loses value faster than a long loan is paid down,
+        which can leave you owing more than it's worth.
+      </p>
+      <p>
+        Tax rules and fees vary by state and dealer. This is an educational estimate, not a
+        loan offer or financial advice; the lender's contract shows your actual terms.
+      </p>
+    </section>
+
+    <p class="foot">Your numbers are saved in this browser only.</p>
+  </main>
+
+  <script src="../toolkit.js?v=41"></script>
+  <script src="../brand.js?v=16"></script>
+  <script src="app.js?v=20"></script>
+</body>
+</html>

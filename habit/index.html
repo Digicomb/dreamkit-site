@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cost of a Habit Planner</title>
+  <link rel="icon" type="image/svg+xml" href="../brands/ddm/logo.svg">
+  <link rel="stylesheet" href="../styles.css?v=44">
+</head>
+<body data-root="../">
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand brand-link" id="brand-home" href="../">
+        <img id="brand-logo" class="brand-logo" src="../brands/ddm/logo.svg" width="36" height="36" alt="">
+        <span id="brand-name">Dream Driven Money Tools</span>
+      </a>
+    </div>
+  </header>
+  <header class="subbar">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <a class="back-link" href="../" aria-label="All planners" title="All planners">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill-rule="evenodd" d="M5 9H23V12H26A4 4 0 0 1 26 20H23A6 6 0 0 1 17 26H11A6 6 0 0 1 5 20ZM23 15V17H26A1 1 0 0 0 26 15Z" fill="#2a78d6"/></svg>
+        <span>Cost of a Habit Planner</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-main">
+        <div class="label" id="hero-label">Your habits cost</div>
+        <div class="hero-num" id="hero-num">$0</div>
+        <div class="sub" id="hero-sub"></div>
+        <div class="verdict verdict-skip" id="verdict"></div>
+      </div>
+      <div class="settings card">
+        <label>If I cut back by
+          <select id="cut">
+            <option value="25">25%</option>
+            <option value="50">Half</option>
+            <option value="75">75%</option>
+            <option value="100">All of it</option>
+          </select>
+        </label>
+        <label>and invest the savings at (% a year)
+          <input id="rate" type="number" min="0" max="15" step="0.5" inputmode="decimal">
+        </label>
+        <label>for
+          <select id="years">
+            <option value="5">5 years</option>
+            <option value="10">10 years</option>
+            <option value="20">20 years</option>
+            <option value="30">30 years</option>
+            <option value="40">40 years</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>Your habits</h2>
+        <span class="sp-group-total" id="habits-total"></span>
+      </div>
+      <div class="hb-head" aria-hidden="true"><span>Habit</span><span>Cost each time</span><span>How often</span><span></span><span class="num">Per year</span><span></span></div>
+      <div class="hb-lines" id="habits"></div>
+      <button type="button" class="small" id="add-habit">+ Add habit</button>
+    </section>
+
+    <section class="stats stats-3" id="stats"></section>
+
+    <section class="card chart-card">
+      <div class="card-head">
+        <h2>What the savings could become</h2>
+        <span class="legend"><span class="lg"><span class="sw hb-sw-inv"></span>Invested</span><span class="lg"><span class="sw hb-sw-cash"></span>Just set aside</span></span>
+      </div>
+      <div id="chart" class="chart"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>Over time</h2></div>
+      <div class="table-wrap">
+        <table class="dbl-table">
+          <thead><tr><th>After</th><th class="num">Spent on habits</th><th class="num">Savings set aside</th><th class="num">If invested</th></tr></thead>
+          <tbody id="table"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card explain">
+      <h2>Spend on what you love</h2>
+      <p>
+        This isn't about guilt. Small, everyday spending adds up quietly, and seeing the yearly number helps
+        you decide on purpose. Keep the habits that bring you joy, and trim the ones you won't miss.
+      </p>
+      <p>
+        Moving the savings to a dream fund or an investment account the same day you skip the habit makes the
+        change real. Investment growth isn't guaranteed; the rate is an assumption for illustration.
+        This is an educational tool, not financial advice.
+      </p>
+    </section>
+
+    <p class="foot">Your habits are saved in this browser only.</p>
+  </main>
+
+  <script src="../toolkit.js?v=41"></script>
+  <script src="../brand.js?v=29"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>

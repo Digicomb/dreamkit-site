@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Couples Fair-Share Planner</title>
+  <link rel="icon" type="image/svg+xml" href="../brands/ddm/logo.svg">
+  <link rel="stylesheet" href="../styles.css?v=44">
+</head>
+<body data-root="../">
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand brand-link" id="brand-home" href="../">
+        <img id="brand-logo" class="brand-logo" src="../brands/ddm/logo.svg" width="36" height="36" alt="">
+        <span id="brand-name">Dream Driven Money Tools</span>
+      </a>
+    </div>
+  </header>
+  <header class="subbar">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <a class="back-link" href="../" aria-label="All planners" title="All planners">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill-rule="evenodd" d="M3 16A8 8 0 1 0 19 16A8 8 0 1 0 3 16ZM13 16A8 8 0 1 0 29 16A8 8 0 1 0 13 16Z" fill="#2a78d6"/></svg>
+        <span>Couples Fair-Share Planner</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-main">
+        <div class="label">Each month, put into the shared account</div>
+        <div class="fs-hero" id="fs-hero"></div>
+        <div class="verdict" id="verdict"></div>
+      </div>
+      <div class="settings card">
+        <label>How to split shared bills
+          <select id="method">
+            <option value="income">By income (fair share)</option>
+            <option value="equal">50 / 50</option>
+            <option value="custom">Custom split</option>
+          </select>
+        </label>
+        <label id="custom-wrap" hidden><span id="custom-label"></span>
+          <input id="custom" type="range" min="0" max="100" step="1">
+        </label>
+        <p class="hint" id="method-note"></p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>The two of you</h2></div>
+      <div class="fs-partners">
+        <div class="fs-partner fs-p1">
+          <label>Name<input id="name1" maxlength="30" placeholder="Partner 1"></label>
+          <label>Monthly take-home pay ($)<input id="income1" type="number" min="0" step="50" inputmode="decimal"></label>
+        </div>
+        <div class="fs-partner fs-p2">
+          <label>Name<input id="name2" maxlength="30" placeholder="Partner 2"></label>
+          <label>Monthly take-home pay ($)<input id="income2" type="number" min="0" step="50" inputmode="decimal"></label>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>What each of you keeps</h2>
+        <span class="legend"><span class="lg"><span class="sw fs-sw-share"></span>Shared bills</span><span class="lg"><span class="sw fs-sw-left"></span>Left for personal spending and saving</span></span>
+      </div>
+      <div class="fs-bars" id="fs-bars"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>Compare ways to split</h2></div>
+      <div class="table-wrap">
+        <table class="dbl-table fs-compare">
+          <thead><tr><th>Split</th><th class="num" id="th-p1">Partner 1 pays</th><th class="num" id="th-p2">Partner 2 pays</th></tr></thead>
+          <tbody id="compare"></tbody>
+        </table>
+      </div>
+      <p class="hint">Tap a row to use that split.</p>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>Shared bills</h2>
+        <span class="sp-group-total" id="bills-total"></span>
+      </div>
+      <p class="hint sp-group-hint">Everything you pay together each month, including joint saving and date nights.</p>
+      <div class="sp-lines" id="bills"></div>
+      <button type="button" class="small" id="add-bill">+ Add bill</button>
+    </section>
+
+    <section class="card explain">
+      <h2>Yours, mine and ours</h2>
+      <p>
+        Many couples use three pots: a shared account for bills you split, and a personal account for each
+        of you. Splitting <strong>by income</strong> means you each put in the same share of your pay, so
+        neither partner is stretched while the other has plenty left.
+      </p>
+      <p>
+        There is no single right answer. Pick the split that feels fair to both of you, and revisit it
+        when incomes or bills change. A short monthly money date helps.
+      </p>
+      <p>This is an educational tool, not financial advice.</p>
+    </section>
+
+    <p class="foot">Your numbers are saved in this browser only.</p>
+  </main>
+
+  <script src="../toolkit.js?v=41"></script>
+  <script src="../brand.js?v=29"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>

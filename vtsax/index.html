@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VTSAX and Chill Planner</title>
+  <link rel="icon" type="image/svg+xml" href="../brands/ddm/logo.svg">
+  <link rel="stylesheet" href="../styles.css?v=44">
+</head>
+<body data-root="../">
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand brand-link" id="brand-home" href="../">
+        <img id="brand-logo" class="brand-logo" src="../brands/ddm/logo.svg" width="36" height="36" alt="">
+        <span id="brand-name">Dream Driven Money Tools</span>
+      </a>
+    </div>
+  </header>
+  <header class="subbar">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <a class="back-link" href="../" aria-label="All planners" title="All planners">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill-rule="evenodd" d="M3 24L12 15L17 20L25 12H21V9H29V17H26V14L17 23L12 18L5 26ZM3 27H29V29H3Z" fill="#2a78d6"/></svg>
+        <span>VTSAX and Chill Planner</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-main">
+        <div class="label" id="hero-label">VTSAX and chill could grow to</div>
+        <div class="hero-num" id="hero-num">$0</div>
+        <div class="sub" id="hero-sub"></div>
+        <div class="verdict verdict-skip" id="verdict"></div>
+      </div>
+      <div class="settings card">
+        <label>Yearly income before taxes ($)
+          <input id="income" type="number" min="0" step="1000" inputmode="decimal">
+        </label>
+        <label>Invest each year (% of income)
+          <input id="pct" type="number" min="0" max="100" step="1" inputmode="decimal">
+        </label>
+        <label>For
+          <select id="years">
+            <option value="10">10 years</option>
+            <option value="15">15 years</option>
+            <option value="20">20 years</option>
+            <option value="25">25 years</option>
+            <option value="30">30 years</option>
+            <option value="35">35 years</option>
+            <option value="40">40 years</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section class="stats stats-3" id="stats"></section>
+
+    <section class="card">
+      <div class="card-head"><h2>Compare with</h2></div>
+      <p class="hint vc-intro">Check the choices to compare. Returns and costs are assumptions you can change.</p>
+      <div class="vc-insts" id="insts"></div>
+    </section>
+
+    <section class="card chart-card">
+      <div class="card-head">
+        <h2>Your money over time</h2>
+        <span class="legend" id="legend"></span>
+      </div>
+      <div id="chart" class="chart"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>After <span id="table-years">35</span> years</h2></div>
+      <div class="table-wrap">
+        <table class="dbl-table vc-table">
+          <thead><tr><th>Choice</th><th class="num">Net return</th><th class="num">You’d have</th><th class="num">Could pay you</th><th class="num">vs. VTSAX</th></tr></thead>
+          <tbody id="table"></tbody>
+        </table>
+      </div>
+      <p class="hint">“Could pay you” uses the 4% guideline: taking about 4% of savings in the first year of retirement, then adjusting for inflation.</p>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>Fine-tune</h2></div>
+      <div class="grid">
+        <label>Raise each year (%)<input id="raise" type="number" min="0" max="15" step="0.5" inputmode="decimal"></label>
+        <label>Already invested ($)<input id="start" type="number" min="0" step="1000" inputmode="decimal"></label>
+        <label>Inflation (% a year)<input id="infl" type="number" min="0" max="10" step="0.5" inputmode="decimal"></label>
+      </div>
+      <div class="checks"><label class="check"><input type="checkbox" id="real"> Show in today’s dollars</label></div>
+    </section>
+
+    <section class="card explain">
+      <h2>What “VTSAX and chill” means</h2>
+      <p>
+        The idea, popularized by JL Collins’ book <em>The Simple Path to Wealth</em>, is to put a steady share of every paycheck into one
+        low-cost fund that owns the whole U.S. stock market, then leave it alone through the ups and downs. VTSAX is Vanguard’s Total
+        Stock Market Index Fund; other low-cost total-market and S&amp;P 500 index funds work much the same way.
+        The “S&amp;P 500, owned directly” line shows the index’s own return with no fund fee, so the gap from VTSAX is roughly
+        what a very low fund fee costs over time.
+      </p>
+      <p>
+        The difference between the lines here is mostly cost and behavior. Index funds charge very little and don’t trade much.
+        Most actively managed funds charge more, and studies such as S&amp;P’s SPIVA reports find most of them trail their index over
+        long periods. Picking stocks and trading often tends to add costs, taxes and mistakes like selling after a drop.
+        Savings accounts are safe and great for an emergency fund, but they usually grow far slower over decades.
+      </p>
+      <p>
+        Returns here are steady averages for illustration. Real markets rise and fall, sometimes sharply, and past returns don’t
+        guarantee future ones. This is an educational tool, not investment advice, and it doesn’t recommend any fund.
+      </p>
+    </section>
+
+    <p class="foot">Your numbers are saved in this browser only.</p>
+  </main>
+
+  <script src="../toolkit.js?v=41"></script>
+  <script src="../brand.js?v=29"></script>
+  <script src="app.js?v=5"></script>
+</body>
+</html>

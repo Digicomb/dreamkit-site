@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Money Doubling Planner</title>
+  <link rel="icon" type="image/svg+xml" href="../brands/ddm/logo.svg">
+  <link rel="stylesheet" href="../styles.css?v=44">
+</head>
+<body data-root="../">
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand brand-link" id="brand-home" href="../">
+        <img id="brand-logo" class="brand-logo" src="../brands/ddm/logo.svg" width="36" height="36" alt="">
+        <span id="brand-name">Dream Driven Money Tools</span>
+      </a>
+    </div>
+  </header>
+  <header class="subbar">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <a class="back-link" href="../" aria-label="All planners" title="All planners">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M3 28V26H8V28ZM10 28V24H15V28ZM17 28V20H22V28ZM24 28V12H29V28Z" fill="#2a78d6"/></svg>
+        <span>Money Doubling Planner</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-main">
+        <div class="label" id="hero-label">Your money could grow to</div>
+        <div class="hero-num" id="hero-num">$0</div>
+        <div class="sub" id="hero-sub"></div>
+      </div>
+      <div class="settings card">
+        <label>Starting amount ($)
+          <input id="amount" type="number" min="1" step="100" inputmode="decimal">
+        </label>
+        <div class="pair">
+          <label>Doubles every (years)
+            <input id="double-years" type="number" min="1" max="100" step="0.1" inputmode="decimal">
+          </label>
+          <label>Yearly return (%)
+            <input id="rate" type="number" min="0.1" max="50" step="0.01" inputmode="decimal">
+          </label>
+        </div>
+        <div class="pair">
+          <label>Years to show
+            <input id="years" type="number" min="1" max="70" step="1" inputmode="numeric">
+          </label>
+          <label>Your age now <span class="opt">(optional)</span>
+            <input id="age" type="number" min="1" max="110" step="1" inputmode="numeric">
+          </label>
+        </div>
+        <p class="error" id="form-error" role="alert"></p>
+      </div>
+    </section>
+
+    <section class="stats" id="stats"></section>
+
+    <section class="card chart-card">
+      <div class="card-head">
+        <h2>Growth over time</h2>
+        <span class="legend"><span class="dot"></span> Each dot is a doubling</span>
+      </div>
+      <div id="chart" class="chart"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>Doubling timeline</h2></div>
+      <div class="table-wrap">
+        <table class="dbl-table">
+          <thead><tr><th>Doubling</th><th id="when-col">Year</th><th class="num">Value</th></tr></thead>
+          <tbody id="timeline"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card explain">
+      <h2>The Rule of 72</h2>
+      <p>
+        A quick way to estimate doubling time: divide 72 by the yearly return. At about
+        <strong>10%</strong> a year, money doubles roughly every <strong>7 years</strong>
+        (72 ÷ 10 ≈ 7.2). Change either box above and the other updates to match.
+      </p>
+      <p>
+        This planner assumes the return is earned every year and left to grow, with no
+        withdrawals, fees or taxes. Real investment returns go up and down and are never
+        guaranteed. It's an illustration of how compounding works, not a prediction or
+        investment advice.
+      </p>
+    </section>
+
+    <p class="foot">Your numbers are saved in this browser only.</p>
+  </main>
+
+  <script src="../toolkit.js?v=41"></script>
+  <script src="../brand.js?v=12"></script>
+  <script src="app.js?v=20"></script>
+</body>
+</html>

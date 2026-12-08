@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Account settings</title>
+  <link rel="icon" type="image/svg+xml" href="../brands/ddm/logo.svg">
+  <link rel="stylesheet" href="../styles.css?v=45">
+</head>
+<body data-root="../">
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand brand-link" id="brand-home" href="../">
+        <img id="brand-logo" class="brand-logo" src="../brands/ddm/logo.svg" width="36" height="36" alt="">
+        <span id="brand-name">Dream Driven Money Tools</span>
+      </a>
+    </div>
+  </header>
+  <header class="subbar">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <a class="back-link" href="../" aria-label="All planners" title="All planners">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M16 4A6 6 0 1 1 16 16A6 6 0 1 1 16 4ZM4 28C4 21 9.5 18 16 18S28 21 28 28Z" fill="#2a78d6" fill-rule="evenodd"/></svg>
+        <span>Account settings</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap page-narrow">
+    <div id="acct-out" class="card" hidden>
+      <h2>You're signed out</h2>
+      <p class="hint">Sign in to save your planners to your account and pick up on any device.</p>
+      <button type="button" class="dk-primary" id="acct-signin">Sign in</button>
+    </div>
+
+    <div id="acct-in" hidden>
+      <section class="card">
+        <h2>Your account</h2>
+        <p class="hint">Signed in as <strong id="acct-email"></strong>. You sign in with a link sent to this email.</p>
+        <form class="acct-row" id="name-form">
+          <label>Your name (optional)
+            <input id="acct-name" type="text" maxlength="80" autocomplete="name">
+          </label>
+          <button type="submit">Save name</button>
+        </form>
+        <p class="acct-note" id="name-note" role="status"></p>
+      </section>
+
+      <section class="card" id="backup-card" hidden>
+        <h2>Work from before you signed in</h2>
+        <p class="hint">When you first signed in, your account already had saved work, so the work that was in this browser was set aside. You can bring it back. It replaces the same planners in your account.</p>
+        <div class="acct-row">
+          <button type="button" id="backup-restore">Bring it back</button>
+          <button type="button" id="backup-discard">Delete it</button>
+        </div>
+        <p class="acct-note" id="backup-note" role="status"></p>
+      </section>
+
+      <section class="card">
+        <h2>Your data</h2>
+        <p class="hint">Download everything your account has saved, as a file you can keep.</p>
+        <button type="button" id="acct-download">Download my data</button>
+        <p class="acct-note" id="download-note" role="status"></p>
+      </section>
+
+      <section class="card danger-zone">
+        <h2>Delete account</h2>
+        <p class="hint">Permanently deletes your account and everything it has saved. This can't be undone.</p>
+        <button type="button" class="danger" id="acct-delete">Delete my account</button>
+        <p class="acct-note" id="delete-note" role="status"></p>
+      </section>
+
+      <p class="foot"><button type="button" class="small" id="acct-signout">Sign out</button></p>
+    </div>
+  </main>
+
+  <script src="../toolkit.js?v=42"></script>
+  <script src="../brand.js?v=29"></script>
+  <script src="../account.js?v=1" data-app="app.js?v=1"></script>
+</body>
+</html>

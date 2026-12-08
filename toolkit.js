@@ -8,7 +8,7 @@ window.TOOLKIT = {
     name: 'Dream Driven Money Tools',
     logo: 'brands/ddm/logo.svg',
     tagline: 'Simple planners to help you dream, save, and spend with confidence.',
-    footer: 'Educational tools, not financial advice. Your information stays in this browser.',
+    footer: 'Educational tools, not financial advice. Without an account, your information stays in this browser.',
   },
   calculators: [
     {
